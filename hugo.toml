@@ -1,0 +1,18 @@
+baseURL = 'https://embertalent.co.uk/'
+languageCode = 'en-gb'
+title = 'Ember Talent'
+
+[[menu.main]]
+name = "About"
+url = "/about/"
+weight = 1
+
+[[menu.main]]
+name = "Roles"
+url = "/roles/"
+weight = 2
+
+[[menu.main]]
+name = "Contact"
+url = "/contact/"
+weight = 3
