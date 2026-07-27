@@ -17,6 +17,11 @@ name = "Contact"
 url = "/contact/"
 weight = 3
 
+[[menu.main]]
+name = "Privacy"
+url = "/privacy/"
+weight = 4
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]

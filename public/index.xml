@@ -21,5 +21,12 @@
       <guid>http://localhost:1313/contact/</guid>
       <description>&lt;p&gt;Whether you&amp;rsquo;re hiring internationally, building a specialist team, or looking for a retained search partner, we&amp;rsquo;d be happy to talk.&lt;/p&gt;&#xA;&lt;div class=&#34;contact-options&#34;&gt;&#xD;&#xA;  &lt;div class=&#34;contact-card&#34;&gt;&#xD;&#xA;    &lt;h2&gt;Email&lt;/h2&gt;&#xD;&#xA;    &lt;p&gt;For hiring support, international expansion, or retained search partnerships, contact us directly.&lt;/p&gt;&#xD;&#xA;    &lt;p&gt;&lt;a href=&#34;mailto:contact@ember-talent.com&#34;&gt;contact@ember-talent.com&lt;/a&gt;&lt;/p&gt;&#xD;&#xA;  &lt;/div&gt;&#xD;&#xA;  &lt;div class=&#34;contact-card&#34;&gt;&#xD;&#xA;    &lt;h2&gt;LinkedIn&lt;/h2&gt;&#xD;&#xA;    &lt;p&gt;Follow Ember Talent for updates, hiring insights, and company news.&lt;/p&gt;&#xD;&#xA;    &lt;p&gt;&lt;a href=&#34;https://www.linkedin.com/company/embertalentint/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Visit us on LinkedIn&lt;/a&gt;&lt;/p&gt;&#xD;&#xA;  &lt;/div&gt;&#xD;&#xA;&lt;/div&gt;</description>
     </item>
+    <item>
+      <title>Privacy Notice</title>
+      <link>http://localhost:1313/privacy/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/privacy/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;p class=&#34;legal-page__updated&#34;&gt;Last updated: 10 July 2026&lt;/p&gt;&#xD;&#xA;&lt;h2 id=&#34;1-who-we-are&#34;&gt;1. Who we are&lt;/h2&gt;&#xA;&lt;p&gt;Ember Talent Limited (&amp;ldquo;Ember Talent&amp;rdquo;, &amp;ldquo;we&amp;rdquo;, &amp;ldquo;us&amp;rdquo; or &amp;ldquo;our&amp;rdquo;) is a UK-based recruitment and talent search business.&lt;/p&gt;&#xA;&lt;p&gt;We specialise in identifying and connecting professionals with career opportunities and supporting organisations with recruitment and talent search.&lt;/p&gt;&#xA;&lt;p&gt;Ember Talent Limited is the controller of the personal information described in this Privacy Notice.&lt;/p&gt;&#xA;&lt;p&gt;If you have any questions about how we use your personal information, you can contact us at:&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
